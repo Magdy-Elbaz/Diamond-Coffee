@@ -1,0 +1,119 @@
+/* Start font */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+
+/* End font */
+
+html {
+    scroll-behavior: smooth;
+    scrollbar-color: var(--light-brown) white;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+}
+
+:root {
+    --light-brown: #a65f00;
+}
+
+.container {
+    padding: 0 150px;
+    margin: 0 auto;
+}
+
+@media (max-width: 990px) {
+    .container {
+        padding: 0 50px;
+    }
+}
+
+a {
+    text-decoration: none;
+}
+
+span,
+p {
+    cursor: context-menu;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Oswald", sans-serif;
+    cursor: context-menu;
+}
+
+#navbar {
+    animation: navbar 1s linear;
+}
+
+@keyframes navbar {
+    0% {
+        transform: translateY(-80px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+#navbar ul li a.active,
+#navbar ul li a:hover {
+    color: var(--light-brown);
+}
+
+#home h2 {
+    animation: place-heading 1s linear;
+}
+
+@keyframes place-heading {
+    0% {
+        transform: translateX(-300px) scale(0);
+    }
+
+    100% {
+        transform: translateX(0) scale(1);
+    }
+}
+
+#home img {
+    animation: place-img 3s linear infinite;
+}
+
+@keyframes place-img {
+    0% {
+        transform: translateY(-25px);
+    }
+
+    50% {
+        transform: translateY(25px);
+    }
+
+    100% {
+        transform: translateY(-25px);
+    }
+}
+
+.toggle:hover span {
+    background-color: var(--light-brown);
+}
+
+.toggle.active span {
+    background-color: rgb(217, 5, 5);
+}
+
+.toggle.active span:first-child {
+    top: 50%;
+    transform: translateY(-50%) rotate(50deg);
+    width: 110%;
+}
+
+.toggle.active span:nth-child(2) {
+    display: none;
+}
+
+.toggle.active span:last-child {
+    top: 2px;
+    transform: rotate(-50deg);
+    width: 110%;
+}

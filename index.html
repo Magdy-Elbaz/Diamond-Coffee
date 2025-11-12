@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- css -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normaliz.css">
+    <link rel="stylesheet" href="css/home.css">
+    <!-- icon -->
+    <link rel="icon" href="img/logo.png">
+    <!-- meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diamond Coffee</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- Start navbar -->
+    <div id="navbar" class="z-3 fixed top-0 w-full border-b-2 border-neutral-700 bg-amber-800  py-2">
+        <div class="container flex items-center justify-between gap-24">
+            <div class="z-50">
+                <img src="img/logo.png" class="w-10" draggable="false">
+            </div>
+            <div class="toggle flex flex-col gap-1 w-6 h-6 lg:hidden z-50">
+                <span class="w-full h-1 bg-slate-200 rounded-sm relative cursor-pointer duration-500"></span>
+                <span class="w-full h-1 bg-slate-200 rounded-sm relative cursor-pointer duration-400"></span>
+                <span class="w-full h-1 bg-slate-200 rounded-sm relative cursor-pointer duration-300"></span>
+            </div>
+            <div
+                class="info absolute translate-x-full lg:translate-x-0 top-0 left-0 md:left-1/2 lg:left-0 h-screen lg:h-fit flex-col lg:flex-row bg-amber-800 lg:bg-transparent lg:relative flex items-center justify-between w-full md:w-1/2 lg:w-full duration-300">
+                <ul class="flex flex-col lg:flex-row list-none mt-20 gap-20 lg:gap-0 lg:mt-0 text-center lg:text-start">
+                    <li class="px-4 text-slate-300"><a href="#home" class="active duration-300">Home</a></li>
+                    <li class="px-4 text-slate-300"><a class="duration-300" href="#about">About</a></li>
+                    <li class="px-4 text-slate-300"><a class="duration-300" href="#menu">Menu</a></li>
+                    <li class="px-4 text-slate-300"><a class="duration-300" href="#testimonials">Testimonials</a></li>
+                    <li class="px-4 text-slate-300"><a class="duration-300" href="#contact">Contact</a></li>
+                </ul>
+                <form action="" class=" absolute bottom-3 left-1/2 -translate-x-1/2 lg:translate-x-0 lg:relative lg:left-0 lg:bottom-0 flex items-center justify-start lg:justify-center gap-2">
+                    <div class="relative">
+                        <input
+                            class="outline-none rounded-2xl pl-2 h-10 text-white pr-8 border-2 border-yellow-700 focus:border-yellow-600 duration-400"
+                            type="text" placeholder="Search..." required>
+                        <button type="submit" class="btn_search absolute right-1 top-2 text-secondery cursor-pointer"><i
+                                class="fa-solid fa-magnifying-glass text-xl text-slate-200"></i></button>
+                    </div>
+                    <div class="flex gap-2">
+                        <button
+                            class="bg-slate-100 hover:bg-slate-200 h-10 w-10 rounded-full flex items-center justify-center cursor-pointer"
+                            type="button">
+                            <i class="fa-solid fa-user text-yellow-700"></i>
+                        </button>
+                        <button
+                            class="bg-slate-100 hover:bg-slate-200 h-10 w-10 rounded-full flex items-center justify-center cursor-pointer"
+                            type="button">
+                            <i class="fa-solid fa-cart-shopping text-yellow-700"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- End navbar -->
+
+    <!-- Start section home -->
+    <div id="home"
+        class="h-screen w-full flex items-center bg-[url(img/home-bg.png)] bg-no-repeat bg-center bg-size-[100%] bg-neutral-100" data-name="home">
+        <div class="container flex items-center ">
+            <div class="w-full sm:w-1/2">
+                <h3 class="m-0 text-xl">Black coffee is awesome.</h3>
+                <h2 class="font-bold text-6xl py-4">TIME DISCOVER COFFEE HOUSE</h2>
+                <p class="w-2/2 mb-4">
+                    We care about quality and sustainability, sourcing ethically and using eco-friendly
+                    practices-because
+                    great coffee should make a difference.
+                </p>
+                <button
+                    class=" bg-yellow-700 hover:bg-yellow-800 p-3 rounded-lg text-slate-200 cursor-pointer duration-200">Explore
+                    More</button>
+            </div>
+            <div class="items-center justify-centerc hidden sm:flex">
+                <img src="img/coffee-home.png" class="w-10/12" draggable="false">
+            </div>
+        </div>
+    </div>
+    <!-- End section home -->
+
+    <!-- Start section about -->
+    <div id="about" class="min-h-screen flex items-center py-10 sm:p-0" data-name="about">
+        <div class="container flex flex-col sm:flex-row items-center gap-4 sm:gap-0">
+            <div class="w-full sm:w-1/2">
+                <img src="img/about-img.png" draggable="false">
+            </div>
+            <div class="flex flex-col gap-4 w-full sm:w-1/2">
+                <h2 class="text-lg sm:text-2xl font-bold"><span class="text-yellow-700">DIAMOND COFFEE</span> ABOUT INFO
+                </h2>
+                <p>
+                    Diamond Coffee began as a small neighborhood café with a passion for great coffee and a welcoming
+                    atmosphere. Today, it's a go-to spot for coffee lovers seeking quality and comfort.
+                </p>
+                <div>
+                    <h4 class="mb-2 tracking-tight font-bold">A Cozy Escape</h4>
+                    <p>
+                        Our café is designed for relaxation-whether you're working, meeting friends, or enjoying a quiet
+                        moment. With a warm ambiance and handcrafted drinks, every visit feels like home.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="mb-2 tracking-tight font-bold">Quality & Sustainability</h4>
+                    <p>
+                        We source premium, sustainable coffee beans and use eco-friendly practices to serve you
+                        responsibly. Every cup supports ethical sourcing and a greener planet.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End section about -->
+
+    <!-- Start section menu -->
+    <div id="menu" class="min-h-screen bg-neutral-100 py-10 sm:p-20" data-name="menu">
+        <div class="container">
+            <div>
+                <p class="text-center text-yellow-700 font-bold">Set Menu</p>
+                <h2 class="text-center text-4xl">our popular menu</h2>
+            </div>
+            <div class="grid grid-cols-1 gap-11 mt-8 lg:grid-cols-2">
+                <div class="border-2 border-yellow-600 flex items-center justify-between p-3 sm:gap-10">
+                    <img src="img/menu-1.png" class="w-20 -ml-11">
+                    <div>
+                        <h4 class="font-bold mb-2">Espresso</h4>
+                        <p class="text-xs mx-2 sm:m-0">
+                            A strong,rich coffee made by forcing hot water through finely-ground coffee beans.
+                        </p>
+                    </div>
+                    <span class="font-bold text-xl text-yellow-700">$20</span>
+                </div>
+                <div class="border-2 border-yellow-600 flex items-center justify-between sm:gap-10 p-3">
+                    <img src="img/menu-5.png" class="w-20 -ml-11">
+                    <div>
+                        <h4 class="font-bold mb-2">Espresso</h4>
+                        <p class="text-xs mx-2 sm:m-0">
+                            A strong,rich coffee made by forcing hot water through finely-ground coffee beans.
+                        </p>
+                    </div>
+                    <span class="font-bold text-xl text-yellow-700">$19</span>
+                </div>
+                <div class="border-2 border-yellow-600 flex items-center justify-between sm:gap-10 p-3">
+                    <img src="img/menu-2.png" class="w-20 -ml-11">
+                    <div>
+                        <h4 class="font-bold mb-2">Americano</h4>
+                        <p class="text-xs mx-2 sm:m-0">
+                            Espresso mixed with hot water for a smoother, milder flavor.
+                        </p>
+                    </div>
+                    <span class="font-bold text-xl text-yellow-700">$19</span>
+                </div>
+                <div class="border-2 border-yellow-600 flex items-center justify-between sm:gap-10 p-3">
+                    <img src="img/menu-6.png" class="w-20 -ml-11">
+                    <div>
+                        <h4 class="font-bold mb-2">Flat White</h4>
+                        <p class="text-xs mx-2 sm:m-0">
+                            Similar to a latte but with a higher ratio of espresso to steamed milk, creating a velvety
+                            texture.
+                        </p>
+                    </div>
+                    <span class="font-bold text-xl text-yellow-700">$16</span>
+                </div>
+                <div class="border-2 border-yellow-600 flex items-center justify-between sm:gap-10 p-3">
+                    <img src="img/menu-3.png" class="w-20 -ml-11">
+                    <div>
+                        <h4 class="font-bold mb-2">Cappuccino</h4>
+                        <p class="text-xs mx-2 sm:m-0">
+                            A balanced mix of espresso, steamed milk,and frothy milk foam.
+                        </p>
+                    </div>
+                    <span class="font-bold text-xl text-yellow-700">$13</span>
+                </div>
+                <div class="border-2 border-yellow-600 flex items-center justify-between sm:gap-10 p-3">
+                    <img src="img/menu-2.png" class="w-20 -ml-11">
+                    <div>
+                        <h4 class="font-bold mb-2">Cortado</h4>
+                        <p class="text-xs mx-2 sm:m-0">
+                            A perfect balance of espresso and warm milk,reducing acidity while keeping the strong coffee
+                            taste.
+                        </p>
+                    </div>
+                    <span class="font-bold text-xl text-yellow-700">$13</span>
+                </div>
+                <div class="border-2 border-yellow-600 flex items-center justify-between sm:gap-10 p-3">
+                    <img src="img/menu-4.png" class="w-20 -ml-11">
+                    <div>
+                        <h4 class="font-bold mb-2">Cappuccino</h4>
+                        <p class="text-xs mx-2 sm:m-0">
+                            A balanced mix of espresso,steamed milk,and frothy milk foam.
+                        </p>
+                    </div>
+                    <span class="font-bold text-xl text-yellow-700">$13</span>
+                </div>
+                <div class="border-2 border-yellow-600 flex items-center justify-between sm:gap-10 p-3">
+                    <img src="img/menu-7.png" class="w-20 -ml-11">
+                    <div>
+                        <h4 class="font-bold mb-2">Mocha</h4>
+                        <p class="text-xs mx-2 sm:m-0">
+                            A sweet blend of espresso, steamed milk, and chocolate syrup, topped with whipped cream.
+                        </p>
+                    </div>
+                    <span class="font-bold text-xl text-yellow-700">$13</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End section menu -->
+
+    <!-- Start section testimonials -->
+    <div id="testimonials" class="py-20 mb-20" data-name="testimonials">
+        <div class="container">
+            <h2 class="text-center font-bold text-3xl mb-26">what our clients says</h2>
+            <div class="grid grid-cols-1 gap-9 gap-y-14 md:grid-cols-2 lg:grid-cols-3 text-center">
+                <div class="bg-gray-100">
+                    <div class="flex gap-10">
+                        <div
+                            class="w-28 h-28 border-7 border-white relative -left-2 -top-11 rounded-full overflow-hidden">
+                            <img src="img/person1.jpg" class=" w-full h-full">
+                        </div>
+                        <h3 class="mt-7">Mustafa Maamoon</h3>
+                    </div>
+                    <p class="text-sm m-3 mx-6 -mt-7">
+                        Diamond Coffee never disappoints! The coffee is always fresh, rich, and perfectly brewed. The
+                        ambiance is
+                        cozy, making it my go-to spot for work and relaxation.
+                    </p>
+                </div>
+                <div class="bg-gray-100">
+                    <div class="flex gap-10">
+                        <div
+                            class="w-28 h-28 border-7 border-zinc-300 relative -left-2 -top-11 rounded-full overflow-hidden">
+                            <img src="img/person4.jpg" class=" w-full h-full">
+                        </div>
+                        <h3 class="mt-7">Ashraf Mohamed</h3>
+                    </div>
+                    <p class="text-sm m-3 mx-6 -mt-7">
+                        The baristas are super friendly, and they remember my order every time! The pastries are fresh,
+                        and the lattes are simply divine. Highly recommended!
+                    </p>
+                </div>
+                <div class="bg-gray-100">
+                    <div class="flex gap-10">
+                        <div
+                            class="w-28 h-28 border-7 border-white relative -left-2 -top-11 rounded-full overflow-hidden">
+                            <img src="img/person2.jpg" class=" w-full h-full">
+                        </div>
+                        <h3 class="mt-7">Mohamed Shokry</h3>
+                    </div>
+                    <p class="text-sm m-3 mx-6 -mt-7">
+                        I appreciate that Diamond Coffee sources. ethical, high-quality beans. The coffee is smooth, and
+                        the
+                        flavors are always on point!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End section testimonials -->
+
+    <!-- Start section contact -->
+    <div id="contact" class="w-full bg-neutral-100" data-name="contact">
+        <div class="flex flex-col lg:flex-row items-center p-10 lg:p-0">
+            <img src="img/img-contact.jpeg" class="md:w-3/4 lg:w-1/2" draggable="false">
+            <form action="" class="flex flex-col gap-3 w-full lg:w-1/2 p-10">
+                <h2 class="text-center text-3xl font-bold bg-yellow-700 p-2 text-slate-50">BOOK A TABLE</h2>
+                <input type="text" placeholder="Your Name"
+                    class="bg-stone-200 rounded-lg hover:bg-stone-300 duration-200 outline-none text-yellow-700 h-10 p-3"
+                    required>
+                <input type="email" placeholder="Your Email"
+                    class="bg-stone-200 rounded-lg hover:bg-stone-300 duration-200 outline-none text-yellow-700 h-10 p-3"
+                    required>
+                <input type="text" placeholder="Persons"
+                    class="bg-stone-200 rounded-lg hover:bg-stone-300 duration-200 outline-none text-yellow-700 h-10 p-3">
+                <input type="date"
+                    class="bg-stone-200 rounded-lg hover:bg-stone-300 duration-200 outline-none text-yellow-700 h-10 p-3">
+                <input type="time"
+                    class="bg-stone-200 rounded-lg hover:bg-stone-300 duration-200 outline-none text-yellow-700 h-10 p-3">
+                <textarea name="" placeholder="Massage"
+                    class="bg-stone-200 rounded-lg hover:bg-stone-300 duration-200 outline-none text-yellow-700 h-30 p-3"></textarea>
+                <button type="submit"
+                    class="bg-stone-400 p-2 text-slate-50 cursor-pointer rounded-lg hover:bg-stone-500 duration-200">BOOK
+                    A TABLE</button>
+            </form>
+        </div>
+    </div>
+    <!-- End section contact -->
+
+    <!-- Start section footer -->
+    <div class="bg-[url(img/footer-bg.png)] p-10 bg-center">
+        <div class="container text-slate-50 grid grid-cols-1 gap-3 md:grid-cols-3">
+            <div class="flex flex-col gap-3">
+                <h4 class="font-bold text-lg text-yellow-600">About Info</h4>
+                <p>
+                    This is the perfect place to find a nice and cozy spot to sip some. You'll find the Java Jungle
+                </p>
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h4>Address: Gharbia Egypt</h4>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h4>Email: contact@magdyelbaz.com</h4>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-phone"></i>
+                    <h4>Phone: 01011111111</h4>
+                </div>
+            </div>
+            <div class="flex flex-col items-center gap-3">
+                <h4 class="font-bold text-lg text-yellow-600">Quick Links</h4>
+                <a href="#home" class="hover:text-yellow-700 duration-150">Home</a>
+                <a href="#about" class="hover:text-yellow-700 duration-150">About US</a>
+                <a href="#testimonials" class="hover:text-yellow-700 duration-150">Testimonials</a>
+                <a href="#contact" class="hover:text-yellow-700 duration-150">Contact</a>
+            </div>
+            <div class="flex flex-col items-center gap-3">
+                <h4 class="font-bold text-lg text-yellow-600">Follow US ON</h4>
+                <a href="#" class="flex gap-1"><i class="fa-brands fa-facebook-f"></i>Facebook</a>
+                <a href="#" class="flex gap-1"><i class="fa-brands fa-twitter"></i>Twitter</a>
+                <a href="#" class="flex gap-1"><i class="fa-brands fa-youtube"></i>Youtube</a>
+                <a href="#" class="flex gap-1"><i class="fa-brands fa-instagram"></i>Instagram</a>
+                <a href="#" class="flex gap-1"><i class="fa-brands fa-linkedin-in"></i>Linkedin</a>
+            </div>
+        </div>
+    </div>
+    <div class="bg-neutral-500 p-3 text-slate-50 text-center">
+        <h4>&copy; All rights reserved | Made by <span class="text-yellow-500">Magdy Elbaz</span></h4>
+    </div>
+    <!-- End section footer -->
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
